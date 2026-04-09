@@ -1,0 +1,4 @@
+Flask
+requests
+# Optional: googletrans (used if available in app.py)
+# googletrans==4.0.0-rc1
